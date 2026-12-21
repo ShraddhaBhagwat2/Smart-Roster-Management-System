@@ -8,7 +8,6 @@ The system generates rosters based on configured rules and provides analytics to
 - **Live App:** https://smart-roster-management-system-wine.vercel.app
 - **Backend API:** https://smart-roster-management-system-ebzq.onrender.com
 - **API Documentation:** https://smart-roster-management-system-ebzq.onrender.com/docs
-- **GitHub Repository:** https://github.com/ShraddhaBhagwat2/Smart-Roster-Management-System
 - **Demo Video:** https://drive.google.com/file/d/1C4OYE0AXw2A8SiS8kcOfnDfAXXnF6FZO/view?usp=sharing
 
 ## Tech Stack
